@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.34.0] 08.12.2026
+
+### Added
+
+- `RouterInfo` type was extended with the `isLocked` field. A locked router refunds all token transfers but still allows liquidity withdrawal from unlocked pools by burning LP tokens.
+- `PoolInfo` type was extended with the optional `routerIsLocked` field. It reflects the pool's router lock status, with the same meaning as `RouterInfo.isLocked`.
+- `PoolInfo` type was extended with the optional `isLocked` field. It indicates whether the pool itself is locked, preventing liquidity withdrawal even if its router is unlocked.
+
 ## [0.33.0] 30.10.2026
 
 ### Added

@@ -21,6 +21,8 @@ export type PoolInfoResponse = {
   collected_token0_protocol_fee: string;
   collected_token1_protocol_fee: string;
   deprecated: boolean;
+  is_locked?: boolean;
+  router_is_locked?: boolean;
   lp_account_address?: string | null;
   lp_balance?: string | null;
   lp_fee: string;

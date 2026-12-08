@@ -7,4 +7,5 @@ export type RouterInfoResponse = {
   pton_wallet_address: string;
   router_type: string;
   pool_creation_enabled: boolean;
+  is_locked: boolean;
 };
