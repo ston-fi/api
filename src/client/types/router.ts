@@ -8,4 +8,5 @@ export type RouterInfoResponse = {
   router_type: string;
   pool_creation_enabled: boolean;
   is_locked: boolean;
+  liquidity_provision_disabled?: boolean;
 };

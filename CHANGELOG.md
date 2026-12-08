@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.35.0] 08.12.2026
+
+### Added
+
+- `RouterInfo` type was extended with the optional `liquidityProvisionDisabled` field. When `true`, the router rejects messages for adding liquidity to pools deployed on it.
+
 ## [0.34.0] 08.12.2026
 
 ### Added

@@ -1,6 +1,6 @@
 {
   "name": "@ston-fi/api",
-  "version": "0.34.0",
+  "version": "0.35.0",
   "description": "Typescript client for Ston.fi Http API",
   "homepage": "https://github.com/ston-fi/api#readme",
   "license": "MIT",
